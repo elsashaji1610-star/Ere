@@ -1,8 +1,0 @@
-{
-  "appId": "io.github.elsashaji1610star.ere",
-  "appName": "Ere",
-  "webDir": "www",
-  "plugins": {
-    "CapacitorHttp": { "enabled": true }
-  }
-}
