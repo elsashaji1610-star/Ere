@@ -1,0 +1,8 @@
+{
+  "appId": "com.shelf.reader",
+  "appName": "Ere",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
