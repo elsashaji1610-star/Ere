@@ -1,7 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Shelf – Free Ebook Reader</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ere</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#f2f5f4;--fg:#14211f;--mu:#667573;--cd:#fff;--ac:#1f6f68;--on:#fff;--bd:#d9e1df;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#f2f5f4;--fg:#14211f;--mu:#667573;--cd:#fff;--ac:#1f6f68;--on:#fff;--bd:#d9e1df;box-sizing:border-box;padding-top:max(env(safe-area-inset-top,0px),32px);padding-bottom:max(env(safe-area-inset-bottom,0px),18px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1716;--fg:#e3ecea;--mu:#8da09d;--cd:#18231f;--ac:#4fb3a9;--on:#06201d;--bd:#26352f}}
 :root[data-theme=dark]{--bg:#0f1716;--fg:#e3ecea;--mu:#8da09d;--cd:#18231f;--ac:#4fb3a9;--on:#06201d;--bd:#26352f}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
@@ -15,14 +15,14 @@ input,textarea,select{font:inherit;color:var(--fg);background:var(--cd);border:1
 h1{font-size:26px;margin:0;flex:1}
 .grp{margin:22px 0 8px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ac);padding-bottom:4px}
 .grp h2{font-size:18px;margin:0}.grp small{color:var(--mu)}
-.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:14px}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:12px}
 .card{position:relative;cursor:pointer}
 .cv{aspect-ratio:2/3;border-radius:4px 8px 8px 4px;overflow:hidden;display:flex;align-items:flex-end;padding:8px;color:#fff;font:700 13px/1.2 Literata,serif;box-shadow:inset 5px 0 0 rgba(0,0,0,.25)}
 .cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:4px 8px 8px 4px}
 .bar{height:3px;background:var(--bd);margin-top:5px}.bar i{display:block;height:100%;background:var(--ac)}
 .cm{font-size:12px;color:var(--mu);margin-top:3px}.dots{position:absolute;right:0;top:0;background:#0007;color:#fff;padding:2px 7px;border-radius:0 8px 0 8px}
 .empty{text-align:center;color:var(--mu);padding:60px 20px}
-#rd{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#rd{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;padding-top:max(env(safe-area-inset-top,0px),32px);padding-bottom:max(env(safe-area-inset-bottom,0px),18px)}
 #rd[hidden],[hidden]{display:none!important}
 .tb{display:flex;align-items:center;gap:2px;padding:4px 6px;border-bottom:1px solid var(--bd)}
 .tb span{flex:1;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600;font-size:14px}
@@ -31,7 +31,7 @@ h1{font-size:26px;margin:0;flex:1}
 .ft{display:flex;align-items:center;gap:6px;padding:4px 8px;border-top:1px solid var(--bd);font-size:13px}
 .ft input{padding:0;border:0;accent-color:var(--ac)}
 #m{position:fixed;inset:0;background:#0006;display:flex;align-items:flex-end;z-index:9}
-#mb{background:var(--bg);width:100%;max-width:640px;margin:0 auto;max-height:80%;overflow:auto;border-radius:16px 16px 0 0;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px))}
+#mb{background:var(--bg);width:100%;max-width:640px;margin:0 auto;max-height:80%;overflow:auto;border-radius:16px 16px 0 0;padding:14px 14px calc(14px + max(env(safe-area-inset-bottom,0px),18px))}
 .tabs{display:flex;gap:4px;margin-bottom:10px}.tabs button{flex:1;border-bottom:2px solid transparent;border-radius:0}.tabs .on{border-color:var(--ac);color:var(--ac);font-weight:600}
 .it{padding:9px 4px;border-bottom:1px solid var(--bd);display:flex;gap:8px;justify-content:space-between;cursor:pointer}
 .it small{color:var(--mu);display:block}
@@ -41,7 +41,7 @@ label{display:block;margin:10px 0 4px;color:var(--mu);font-size:13px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 14px;border-radius:20px;z-index:20}
 </style></head><body>
 <div id="lib">
-<header><h1>Shelf</h1><button class="p" id="imp">+ Add books</button></header>
+<header><h1>Ere</h1><button class="p" id="imp">+ Add books</button></header>
 <input type="file" id="fi" accept=".epub,.pdf,application/epub+zip,application/pdf" multiple hidden>
 <input id="q" type="search" placeholder="Search your library">
 <div id="shelves"></div></div>
