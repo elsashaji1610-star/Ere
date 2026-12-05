@@ -1,18 +1,19 @@
 {
-  "name": "shelf-reader",
+  "name": "ere-reader",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "libs": "node scripts/copy-libs.js"
   },
   "dependencies": {
-    "@capacitor/android": "^6.1.2",
-    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
     "epubjs": "0.3.93",
     "jszip": "3.10.1",
     "pdfjs-dist": "3.11.174"
   },
   "devDependencies": {
-    "@capacitor/cli": "^6.1.2"
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^8.0.0"
   }
 }
